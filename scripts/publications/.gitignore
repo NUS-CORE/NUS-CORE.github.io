@@ -1,0 +1,4 @@
+# Downloaded figures and PDFs (re-created by thumbs/grab.py, figs.py, pdffig.py)
+thumbs/fig/
+thumbs/pdf/
+__pycache__/

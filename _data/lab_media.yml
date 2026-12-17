@@ -1,0 +1,15 @@
+# Lab video / social channels, shown in the footer and on the homepage.
+# icon: a Font Awesome class, or leave it out and give `badge` (text drawn in a coloured tile).
+- name: YouTube
+  url: https://www.youtube.com/@CORE_Lab_NUS
+  icon: fa-brands fa-youtube
+  color: "#ff0000"
+- name: Bilibili
+  url: https://space.bilibili.com/3691000335697948
+  icon: fa-brands fa-bilibili
+  color: "#00a1d6"
+- name: 小红书
+  handle: 新国大机器人 CORE Lab NUS
+  url: https://xhslink.com/o/Gqmp8mHX9o
+  badge: 小红书
+  color: "#ff2442"

@@ -1,0 +1,68 @@
+# Featured research on the homepage. Only entries with a `video` are shown, newest
+# `date` first, so adding a work here is enough to place it.
+# video: looping clip in assets/video/lab/ (muted, autoplay); image: poster frame.
+# Clips are cut from the project pages in assets/standalone/ (or the external page in `link`).
+
+- title: "AeroManip-VLA: Vision-Language-Action Learning for Aerial Manipulation"
+  date: 2026-09-29
+  venue: Under Review
+  blurb: A scalable data engine and VLA model that let a drone follow language instructions to pick, place and open things around a home.
+  video: aeromanip.mp4
+  image: publication_preview/aeromanip.jpg
+  link: https://ruihuangnus.github.io/AeroManip-VLA-page/
+
+- title: "WorldSlider: Generating Parallel Worlds of a Flight"
+  date: 2026-09-02
+  venue: "2026"
+  blurb: Draws a flight path as a wireframe control video (FlightGrid) and lets a video model build new worlds around it, keeping the flight intact.
+  video: worldslider.mp4
+  image: publication_preview/worldslider.jpg
+  link: /assets/standalone/WorldSlider/
+
+- title: Safe Multi-Agent Navigation via Constrained HJB-Informed Learning
+  date: 2026-07-13
+  venue: RSS 2026
+  blurb: Constrained, HJB-informed learning for multi-agent navigation in dense, cluttered environments, validated on real drones.
+  video: hjb_gnn.mp4
+  image: publication_preview/hjb_gnn.jpg
+  link: /assets/standalone/HJB-GNN/
+
+- title: "MARS-Dragonfly: Agile Flight of Modular Aerial Robots"
+  date: 2026-04-07
+  venue: "2026"
+  blurb: A single-servo mechanism for passive docking, locking and active separation, enabling agile rather than quasi-static flight.
+  video: mars2.mp4
+  image: publication_preview/mars2.jpg
+  link: /assets/standalone/MARS2/
+
+- title: "SIGN: Safety-Aware Image-Goal Navigation for Drones"
+  date: 2025-12-18
+  venue: RA-L 2025
+  blurb: A sim-to-real RL framework that lets a drone explore an unknown space and reach the place shown in a goal image, safely.
+  video: sign.mp4
+  image: publication_preview/sign.jpg
+  link: /assets/standalone/SIGN/
+
+- title: "MARS-FTCP: Fault-Tolerant Control of Modular Aerial Robots"
+  date: 2025-10-19
+  venue: IROS 2025
+  blurb: Fault-tolerant control reallocation for any number and formation of drone modules, plus agile trajectory planning.
+  video: mars_ftcp.mp4
+  image: publication_preview/mars_ftcp.jpg
+  link: /assets/standalone/MARS-FTCP/
+
+- title: Data-Driven Stabilization of Nonlinear Systems
+  date: 2025-10-18
+  venue: "2025"
+  blurb: From model-based to direct data-driven stabilization of unknown nonlinear systems via state-dependent representations, tested on hardware.
+  video: axxbxu.mp4
+  image: publication_preview/axxbxu.jpg
+  link: /assets/standalone/AxxBxu/
+
+# Kept for reference; not shown because it has no video.
+- title: "VIPO: Value Function Inconsistency Penalized Offline RL"
+  date: 2026-09-29
+  venue: ICML 2026
+  blurb: Model-based offline RL that replaces heuristic uncertainty penalties with self-supervised feedback from value-function inconsistency.
+  image: publication_preview/vipo.jpg
+  link: /assets/standalone/vipo/

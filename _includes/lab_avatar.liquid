@@ -1,0 +1,17 @@
+{% comment %}
+  Square portrait for a person. Uses assets/img/people/<photo> when set, otherwise
+  an initials tile. Params: person (object with name, photo).
+{% endcomment %}
+{% if include.person.photo %}
+  <img
+    class="lab-avatar"
+    src="{{ include.person.photo | prepend: '/assets/img/people/' | relative_url }}"
+    alt="{{ include.person.name }}"
+    loading="lazy"
+  >
+{% else %}
+  {% assign parts = include.person.name | split: ' ' %}
+  {% assign first = parts | first | slice: 0 %}
+  {% assign last = parts | last | slice: 0 %}
+  <div class="lab-avatar" role="img" aria-label="{{ include.person.name }}">{{ first }}{{ last }}</div>
+{% endif %}

@@ -1,0 +1,482 @@
+{
+ "chen2026aero": {
+  "arxiv": "2509.17340",
+  "title": "AERO-MPPI: Anchor-Guided Ensemble Trajectory Optimization for Agile Mapless Drone Navigation",
+  "gh_abs": [
+   "https://github.com/XinChen-stars/AERO_MPPI"
+  ],
+  "html": true,
+  "gh_text": [
+   "https://github.com/XinChen-stars/AERO_MPPI",
+   "https://github.com/nvidia/warp",
+   "http://github.com/jax-ml/jax",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/chen2026aero.png"
+ },
+ "huang2026aeromanip": {
+  "arxiv": "2609.36915",
+  "title": "AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/huang2026aeromanip.png"
+ },
+ "yan2026aion": {
+  "arxiv": "2601.15614",
+  "title": "AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning",
+  "gh_abs": [
+   "https://github.com/Zichen-Yan/AION"
+  ],
+  "html": true,
+  "gh_text": [
+   "https://github.com/Zichen-Yan/AION",
+   "https://github.com/isaac-sim/IsaacSim",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/yan2026aion.png"
+ },
+ "xie2026camera": {
+  "arxiv": "2612.24864",
+  "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/xie2026camera.png"
+ },
+ "wan2026diffpf": {
+  "arxiv": "2507.15716",
+  "title": "DiffPF: Differentiable Particle Filtering With Generative Sampling via Conditional Diffusion Models",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/ZiyuNUS/DiffPF",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/wan2026diffpf.png"
+ },
+ "hou2026langgap": {
+  "arxiv": "2603.00592",
+  "title": "LangGap: Diagnosing and Closing the Language Gap in Vision-Language-Action Models",
+  "gh_abs": [
+   "https://github.com/YC11Hou/langgap"
+  ],
+  "html": true,
+  "gh_text": [
+   "https://github.com/YC11Hou/langgap",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/hou2026langgap.png"
+ },
+ "sun2026learning": {
+  "arxiv": "2508.21592",
+  "title": "Learning Agile Gate Traversal via Analytical Optimal Policy Gradient",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "http://github.com/jax-ml/jax",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/sun2026learning.png"
+ },
+ "gerdpratoom2026learning": {
+  "arxiv": "2609.30696",
+  "title": "Learning Vision-Based Agile Gap Traversal: Differentiable Simulation with a Warm-Started Critic",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "http://github.com/jax-ml/jax",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/gerdpratoom2026learning.png"
+ },
+ "sima2026macronav": {
+  "arxiv": "2511.04320",
+  "title": "MacroNav: Multi-Task Context Representation Learning Enables Efficient Navigation in Unknown Environments",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/SimonKennethRobo/MacroNav",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/sima2026macronav.png"
+ },
+ "huang2026mars": {
+  "arxiv": "2604.05499",
+  "title": "MARS-Dragonfly: Agile and Robust Flight Control of Modular Aerial Robot Systems",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/huang2026mars.png"
+ },
+ "yan2026omni": {
+  "arxiv": "2610.36968",
+  "title": "Omni-IGN: Onboard Image-Goal Navigation for Drones with Omnidirectional Vision",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/yan2026omni.png"
+ },
+ "duan2026optimization": {
+  "arxiv": "2604.10635",
+  "title": "On the Optimization Landscape of Observer-based Dynamic Linear Quadratic Control",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/jieli18/od_lqr",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/duan2026optimization.png"
+ },
+ "cao2026step": {
+  "arxiv": "2603.17579",
+  "title": "One-Step Sampler for Boltzmann Distributions via Drifting",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/cao2026step.png"
+ },
+ "sima2026reco": {
+  "arxiv": "2610.01612",
+  "title": "ReCo: Response-Consistent Locomotion with Policy-Aware MPC for Legged Manipulation",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/leggedrobotics/ocs2",
+   "https://github.com/skywoodsz/qm_control",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/sima2026reco.png"
+ },
+ "wang2026safe": {
+  "arxiv": "2506.22117",
+  "title": "Safe Multi-Agent Navigation via Constrained HJB-Informed Learning",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/hublan24/HJB-GNN",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/wang2026safe.png"
+ },
+ "huang2026transformars": {
+  "arxiv": "2509.14025",
+  "title": "TransforMARS: Fault-Tolerant Self-Reconfiguration for Arbitrarily Shaped Modular Aerial Robot Systems",
+  "gh_abs": [
+   "https://github.com/RuiHuangNUS/TransforMARS"
+  ],
+  "html": true,
+  "gh_text": [
+   "https://github.com/RuiHuangNUS/TransforMARS",
+   "https://github.com/USC-ACTLab/crazyswarm",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/huang2026transformars.png"
+ },
+ "chen2026vipo": {
+  "arxiv": "2504.11944",
+  "title": "VIPO: Value Function Inconsistency Penalized Offline Reinforcement Learning",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/NUS-CORE/vipo",
+   "https://github.com/yihaosun1124/OfflineRL-Kit",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/chen2026vipo.png"
+ },
+ "wang2025diffcoord": {
+  "arxiv": "2509.01630",
+  "title": "DiffCoord: Differentiable Coordination for Distributed Multi-Agent Trajectory Optimization",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/BinghengNUS/DiffCoord",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/wang2025diffcoord.png"
+ },
+ "wan2025filter": {
+  "arxiv": "2503.01274",
+  "title": "DnD Filter: Differentiable State Estimation for Dynamic Systems using Diffusion Models",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/ZiyuNUS/DnDFilter",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/wan2025filter.png"
+ },
+ "meng2025incremental": {
+  "arxiv": "2508.21367",
+  "title": "Incremental Policy Iteration for Unknown Nonlinear Systems with Stability and Performance Guarantees",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/meng2025incremental.png"
+ },
+ "huang2025mars": {
+  "arxiv": "2503.09351",
+  "title": "MARS-FTCP: Robust Fault-Tolerant Control and Agile Trajectory Planning for Modular Aerial Robot Systems",
+  "gh_abs": [
+   "https://github.com/RuiHuangNUS/MARS-FTCP"
+  ],
+  "html": true,
+  "gh_text": [
+   "https://github.com/RuiHuangNUS/MARS-FTCP",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/huang2025mars.png"
+ },
+ "huang2025robust": {
+  "arxiv": "2503.09376",
+  "title": "Robust Self-Reconfiguration for Fault-Tolerant Control of Modular Aerial Robot Systems",
+  "gh_abs": [
+   "https://github.com/RuiHuangNUS/MARS-Reconfig"
+  ],
+  "html": true,
+  "gh_text": [
+   "https://github.com/RuiHuangNUS/MARS-Reconfig",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/huang2025robust.png"
+ },
+ "lu2025safe": {
+  "arxiv": "2401.17837",
+  "title": "Safe Reinforcement Learning-Based Eco-Driving Control for Mixed Traffic Flows With Disturbances",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/lu2025safe.png"
+ },
+ "yan2025sign": {
+  "arxiv": "2508.12394",
+  "title": "SIGN: Safety-Aware Image-Goal Navigation for Autonomous Drones via Reinforcement Learning",
+  "gh_abs": [
+   "https://github.com/Zichen-Yan/SIGN"
+  ],
+  "html": true,
+  "gh_text": [
+   "https://github.com/Zichen-Yan/SIGN",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/yan2025sign.png"
+ },
+ "li2025stabilization": {
+  "arxiv": "2510.16451",
+  "title": "Stabilization of Nonlinear Systems with State-Dependent Representation: From Model-Based to Direct Data-Driven Control",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/li2025stabilization.png"
+ },
+ "chen2025taming": {
+  "arxiv": "2505.05126",
+  "title": "Taming OOD Actions for Offline Reinforcement Learning: An Advantage-Based Approach",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/NUS-CORE/adac",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/chen2025taming.png"
+ },
+ "wang2025target": {
+  "arxiv": "2511.09173",
+  "title": "Target-Aligned Fusion for Decision-Sequence Learning under Dynamics Shift",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/wang2025target.png"
+ },
+ "wang2024auto": {
+  "arxiv": "2406.04858",
+  "title": "Auto-Multilift: Distributed Learning and Control for Cooperative Load Transportation With Quadrotors",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/RCL-NUS/Auto-Multilift",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/wang2024auto.png"
+ },
+ "chen2024global": {
+  "arxiv": "2505.01041",
+  "title": "Global Optimality of Single-Timescale Actor-Critic under Continuous State-Action Space: A Study on Linear Quadratic Regulator",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/chen2024global.png"
+ },
+ "wang2024trust": {
+  "arxiv": "2309.05955",
+  "title": "Trust-Region Neural Moving Horizon Estimation for Robots",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/BinghengNUS/TR-NeuroMHE",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/wang2024trust.png"
+ },
+ "chen2023finite": {
+  "arxiv": "2210.09921",
+  "title": "Finite-Time Analysis of Single-Timescale Actor-Critic",
+  "gh_abs": [],
+  "html": false,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ]
+ },
+ "chen2023global": {
+  "arxiv": "2208.08744",
+  "title": "Global Convergence of Two-Timescale Actor-Critic for Solving Linear Quadratic Regulator",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/chen2023global.png"
+ },
+ "wang2023learning": {
+  "arxiv": "2209.11097",
+  "title": "Learning Agile Flight Maneuvers: Deep SE(3) Motion Planning and Control for Quadrotors",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/wang2023learning.png"
+ },
+ "wang2023neural": {
+  "arxiv": "2206.10397",
+  "title": "Neural Moving Horizon Estimation for Robust Flight Control",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/RCL-NUS/NeuroMHE",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/wang2023neural.png"
+ },
+ "duan2023optimization": {
+  "arxiv": "2201.09598",
+  "title": "On the Optimization Landscape of Dynamic Output Feedback Linear Quadratic Control",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/soc-ucsd/LQG_gradient",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ]
+ },
+ "duan2023optimizationb": {
+  "arxiv": "2310.19022",
+  "title": "Optimization Landscape of Policy Gradient Methods for Discrete-Time Static Output Feedback",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/jieli18/sof",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ]
+ },
+ "duan2022optimizationb": {
+  "arxiv": "2209.05042",
+  "title": "On the Optimization Landscape of Dynamic Output Feedback: A Case Study for Linear Quadratic Regulator",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/duan2022optimizationb.png"
+ },
+ "duan2022optimization": {
+  "arxiv": "2109.13132",
+  "title": "Optimization Landscape of Gradient Descent for Discrete-time Static Output Feedback",
+  "gh_abs": [],
+  "html": false,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ]
+ },
+ "wang2021differentiable": {
+  "arxiv": "2108.03212",
+  "title": "Differentiable Moving Horizon Estimation for Robust Flight Control",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/BinghengNUS/DMHE",
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/wang2021differentiable.png"
+ },
+ "xiong2020finite": {
+  "arxiv": "2009.14257",
+  "title": "Finite-Time Analysis for Double Q-learning",
+  "gh_abs": [],
+  "html": true,
+  "gh_text": [
+   "https://github.com/arXiv/html_feedback",
+   "https://github.com/brucemiller/LaTeXML"
+  ],
+  "fig": "fig/xiong2020finite.png"
+ }
+}

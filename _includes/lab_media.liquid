@@ -1,0 +1,20 @@
+{% comment %} Lab channels from _data/lab_media.yml. Pass style="pills" for labelled buttons, otherwise icons only. {% endcomment %}
+<div class="lab-media{% if include.style == 'pills' %} lab-media-pills{% endif %}">
+  {% for m in site.data.lab_media %}
+    <a
+      href="{{ m.url }}"
+      target="_blank"
+      rel="noopener"
+      title="{{ m.name }}{% if m.handle %} · {{ m.handle }}{% endif %}"
+      aria-label="{{ m.name }}"
+      style="--media-color: {{ m.color }}"
+    >
+      {% if m.icon %}
+        <i class="{{ m.icon }}"></i>
+      {% else %}
+        <span class="lab-media-badge">{{ m.badge }}</span>
+      {% endif %}
+      {% if include.style == 'pills' and m.icon %}<span class="lab-media-name">{{ m.name }}</span>{% endif %}
+    </a>
+  {% endfor %}
+</div>

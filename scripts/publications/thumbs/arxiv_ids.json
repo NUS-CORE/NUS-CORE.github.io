@@ -1,0 +1,277 @@
+{
+ "chen2026aero": {
+  "arxiv": "2509.17340",
+  "title": "AERO-MPPI: Anchor-Guided Ensemble Trajectory Optimization for Agile Mapless Drone Navigation",
+  "how": "bib"
+ },
+ "huang2026aeromanip": {
+  "arxiv": "2609.36915",
+  "title": "AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations",
+  "how": "bib"
+ },
+ "yan2026aion": {
+  "arxiv": "2601.15614",
+  "title": "AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning",
+  "how": "bib"
+ },
+ "xie2026camera": {
+  "arxiv": "2612.24864",
+  "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors",
+  "how": "bib"
+ },
+ "wan2026diffpf": {
+  "arxiv": "2507.15716",
+  "title": "DiffPF: Differentiable Particle Filtering With Generative Sampling via Conditional Diffusion Models",
+  "how": "search"
+ },
+ "chen2026finite": {
+  "arxiv": null,
+  "title": "Finite-Time Analysis of Actor-Critic Methods with Deep Neural Network Approximation",
+  "how": "search"
+ },
+ "lyu2026instruction": {
+  "arxiv": null,
+  "title": "From Instruction Following to Cognitive Navigation: A Survey on the Evolution of Vision-and-Language Navigation",
+  "how": "search"
+ },
+ "hou2026langgap": {
+  "arxiv": "2603.00592",
+  "title": "LangGap: Diagnosing and Closing the Language Gap in Vision-Language-Action Models",
+  "how": "search"
+ },
+ "sun2026learning": {
+  "arxiv": "2508.21592",
+  "title": "Learning Agile Gate Traversal via Analytical Optimal Policy Gradient",
+  "how": "search"
+ },
+ "gerdpratoom2026learning": {
+  "arxiv": "2609.30696",
+  "title": "Learning Vision-Based Agile Gap Traversal: Differentiable Simulation with a Warm-Started Critic",
+  "how": "bib"
+ },
+ "sima2026macronav": {
+  "arxiv": "2511.04320",
+  "title": "MacroNav: Multi-Task Context Representation Learning Enables Efficient Navigation in Unknown Environments",
+  "how": "search"
+ },
+ "huang2026mars": {
+  "arxiv": "2604.05499",
+  "title": "MARS-Dragonfly: Agile and Robust Flight Control of Modular Aerial Robot Systems",
+  "how": "bib"
+ },
+ "xin2026octopus": {
+  "arxiv": null,
+  "title": "Octopus-inspired muscle activation unlocks high-DOF motion from a single actuator",
+  "how": "search"
+ },
+ "yan2026omni": {
+  "arxiv": "2610.36968",
+  "title": "Omni-IGN: Onboard Image-Goal Navigation for Drones with Omnidirectional Vision",
+  "how": "bib"
+ },
+ "duan2026optimization": {
+  "arxiv": "2604.10635",
+  "title": "On the Optimization Landscape of Observer-based Dynamic Linear Quadratic Control",
+  "how": "bib"
+ },
+ "cao2026step": {
+  "arxiv": "2603.17579",
+  "title": "One-Step Sampler for Boltzmann Distributions via Drifting",
+  "how": "bib"
+ },
+ "sima2026reco": {
+  "arxiv": "2610.01612",
+  "title": "ReCo: Response-Consistent Locomotion with Policy-Aware MPC for Legged Manipulation",
+  "how": "bib"
+ },
+ "wang2026resilient": {
+  "arxiv": null,
+  "title": "Resilient Safe Stabilization of Switched Nonlinear Systems Under Denial-of-Service Attacks",
+  "how": "search"
+ },
+ "wang2026safe": {
+  "arxiv": "2506.22117",
+  "title": "Safe Multi-Agent Navigation via Constrained HJB-Informed Learning",
+  "how": "search"
+ },
+ "huang2026transformars": {
+  "arxiv": "2509.14025",
+  "title": "TransforMARS: Fault-Tolerant Self-Reconfiguration for Arbitrarily Shaped Modular Aerial Robot Systems",
+  "how": "bib"
+ },
+ "lu2026tube": {
+  "arxiv": null,
+  "title": "Tube-Based Robust Smooth Transfer for Switched Systems",
+  "how": "search"
+ },
+ "chen2026vipo": {
+  "arxiv": "2504.11944",
+  "title": "VIPO: Value Function Inconsistency Penalized Offline Reinforcement Learning",
+  "how": "bib"
+ },
+ "wang2025diffcoord": {
+  "arxiv": "2509.01630",
+  "title": "DiffCoord: Differentiable Coordination for Distributed Multi-Agent Trajectory Optimization",
+  "how": "bib"
+ },
+ "wan2025filter": {
+  "arxiv": "2503.01274",
+  "title": "DnD Filter: Differentiable State Estimation for Dynamic Systems using Diffusion Models",
+  "how": "search"
+ },
+ "meng2025incremental": {
+  "arxiv": "2508.21367",
+  "title": "Incremental Policy Iteration for Unknown Nonlinear Systems with Stability and Performance Guarantees",
+  "how": "search"
+ },
+ "huang2025complexity": {
+  "arxiv": null,
+  "title": "Low-Complexity Q-Value Iteration Learning for Linear Quadratic Regulators Without Initial Stabilizing Gain",
+  "how": "search"
+ },
+ "huang2025mars": {
+  "arxiv": "2503.09351",
+  "title": "MARS-FTCP: Robust Fault-Tolerant Control and Agile Trajectory Planning for Modular Aerial Robot Systems",
+  "how": "bib"
+ },
+ "chen2025convergence": {
+  "arxiv": null,
+  "title": "On the Convergence of Continuous Single-timescale Actor-critic",
+  "how": "search"
+ },
+ "huang2025robust": {
+  "arxiv": "2503.09376",
+  "title": "Robust Self-Reconfiguration for Fault-Tolerant Control of Modular Aerial Robot Systems",
+  "how": "bib"
+ },
+ "lu2025safe": {
+  "arxiv": "2401.17837",
+  "title": "Safe Reinforcement Learning-Based Eco-Driving Control for Mixed Traffic Flows With Disturbances",
+  "how": "search"
+ },
+ "yan2025sign": {
+  "arxiv": "2508.12394",
+  "title": "SIGN: Safety-Aware Image-Goal Navigation for Autonomous Drones via Reinforcement Learning",
+  "how": "bib"
+ },
+ "li2025stabilization": {
+  "arxiv": "2510.16451",
+  "title": "Stabilization of Nonlinear Systems with State-Dependent Representation: From Model-Based to Direct Data-Driven Control",
+  "how": "bib"
+ },
+ "chen2025taming": {
+  "arxiv": "2505.05126",
+  "title": "Taming OOD Actions for Offline Reinforcement Learning: An Advantage-Based Approach",
+  "how": "bib"
+ },
+ "wang2025target": {
+  "arxiv": "2511.09173",
+  "title": "Target-Aligned Fusion for Decision-Sequence Learning under Dynamics Shift",
+  "how": "bib"
+ },
+ "wang2024auto": {
+  "arxiv": "2406.04858",
+  "title": "Auto-Multilift: Distributed Learning and Control for Cooperative Load Transportation With Quadrotors",
+  "how": "bib"
+ },
+ "chen2024global": {
+  "arxiv": "2505.01041",
+  "title": "Global Optimality of Single-Timescale Actor-Critic under Continuous State-Action Space: A Study on Linear Quadratic Regulator",
+  "how": "search"
+ },
+ "cheng2024state": {
+  "arxiv": null,
+  "title": "State predictor-based deep model reference adaptive control for quadrotor trajectory tracking",
+  "how": "search"
+ },
+ "wang2024trust": {
+  "arxiv": "2309.05955",
+  "title": "Trust-Region Neural Moving Horizon Estimation for Robots",
+  "how": "search"
+ },
+ "chen2023finite": {
+  "arxiv": "2210.09921",
+  "title": "Finite-Time Analysis of Single-Timescale Actor-Critic",
+  "how": "search"
+ },
+ "chen2023global": {
+  "arxiv": "2208.08744",
+  "title": "Global Convergence of Two-Timescale Actor-Critic for Solving Linear Quadratic Regulator",
+  "how": "search"
+ },
+ "wang2023learning": {
+  "arxiv": "2209.11097",
+  "title": "Learning Agile Flight Maneuvers: Deep SE(3) Motion Planning and Control for Quadrotors",
+  "how": "search"
+ },
+ "wang2023neural": {
+  "arxiv": "2206.10397",
+  "title": "Neural Moving Horizon Estimation for Robust Flight Control",
+  "how": "search"
+ },
+ "duan2023optimization": {
+  "arxiv": "2201.09598",
+  "title": "On the Optimization Landscape of Dynamic Output Feedback Linear Quadratic Control",
+  "how": "search"
+ },
+ "duan2023optimizationb": {
+  "arxiv": "2310.19022",
+  "title": "Optimization Landscape of Policy Gradient Methods for Discrete-Time Static Output Feedback",
+  "how": "search"
+ },
+ "zhao2023unifying": {
+  "arxiv": null,
+  "title": "Unifying performance specifications in tracking control of MIMO nonlinear systems with actuation faults",
+  "how": "search"
+ },
+ "xiong2022deterministic": {
+  "arxiv": null,
+  "title": "Deterministic Policy Gradient: Convergence Analysis",
+  "how": "search"
+ },
+ "duan2022optimizationb": {
+  "arxiv": "2209.05042",
+  "title": "On the Optimization Landscape of Dynamic Output Feedback: A Case Study for Linear Quadratic Regulator",
+  "how": "search"
+ },
+ "duan2022optimization": {
+  "arxiv": "2109.13132",
+  "title": "Optimization Landscape of Gradient Descent for Discrete-time Static Output Feedback",
+  "how": "search"
+ },
+ "zhao2022unified": {
+  "arxiv": null,
+  "title": "Unified Mapping Function-Based Neuroadaptive Control of Constrained Uncertain Robotic Systems",
+  "how": "search"
+ },
+ "wang2021differentiable": {
+  "arxiv": "2108.03212",
+  "title": "Differentiable Moving Horizon Estimation for Robust Flight Control",
+  "how": "search"
+ },
+ "gao2021exponential": {
+  "arxiv": null,
+  "title": "Exponential tracking control of MIMO nonlinear systems with actuator failures and nonparametric uncertainties",
+  "how": "search"
+ },
+ "zhao2021faster": {
+  "arxiv": null,
+  "title": "Faster Non-asymptotic Convergence for Double Q-learning",
+  "how": "search"
+ },
+ "weng2021momentum": {
+  "arxiv": null,
+  "title": "Finite-Time Theory for Momentum Q-learning",
+  "how": "search"
+ },
+ "zhang2021parallel": {
+  "arxiv": null,
+  "title": "Parallel Collaborative Motion Planning with Alternating Direction Method of Multipliers",
+  "how": "search"
+ },
+ "xiong2020finite": {
+  "arxiv": "2009.14257",
+  "title": "Finite-Time Analysis for Double Q-learning",
+  "how": "bib"
+ }
+}

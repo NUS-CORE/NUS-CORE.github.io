@@ -1,0 +1,132 @@
+# CORE Lab members, rendered by _pages/people.md.
+#
+# DRAFT: assembled from the "News" section of Prof. Zhao's homepage
+# (https://sites.google.com/view/lzhao). Please confirm who is current and who has
+# graduated, and fill in the blanks.
+#
+# Fields per person (all optional except name):
+#   name, role, since, until, now (alumni: current position),
+#   photo (file in assets/img/people/; an initials avatar is shown if missing),
+#   homepage, scholar, github, email, research (a short research focus line)
+
+pi:
+  name: Lin Zhao
+  title: Assistant Professor
+  photo: # e.g. lin_zhao.jpg in assets/img/people/
+  affiliation: >
+    Department of Electrical and Computer Engineering, National University of Singapore.
+    Jointly affiliated with <a href="https://temasek-labs.nus.edu.sg/">Temasek Laboratories</a>
+    and the <a href="https://ai.nus.edu.sg/">NUS Artificial Intelligence Institute</a>.
+  email: zhaolin@nus.edu.sg
+  office: Block E4 #08-16, 4 Engineering Drive 3, Singapore 117583
+  homepage: https://sites.google.com/view/lzhao
+  scholar: https://scholar.google.com/citations?user=091lFhYAAAAJ
+  orcid: https://orcid.org/0000-0002-1078-887X
+  bio: >
+    Lin Zhao is an Assistant Professor in the Department of Electrical and Computer Engineering at the
+    National University of Singapore. He received his PhD in ECE and MSc in Mathematics from The Ohio State
+    University in 2017, and his BS and MS in Control Science and Engineering from Harbin Institute of
+    Technology in 2010 and 2012. Before joining NUS in 2020, he was a research scientist at Aptiv Pittsburgh
+    Technology Center (now Motional), working on autonomous driving.
+  honors:
+    - Inaugural Robert Brown Promising Researcher Award, Ministry of Education, Singapore (2025)
+    - College Teaching Excellence Award, NUS (AY2023/2024)
+    - AI Singapore Grand Challenge Award in Robust AI (2023, Co-PI)
+  service:
+    - Area Chair, NeurIPS, ICML and ICLR
+    - Associate Editor, IEEE RA-L, IEEE T-CST, IROS, CDC and ACC
+    - Editorial Board, Unmanned Systems; Young Editorial Board, Journal of Systems Science and Complexity
+    - General Co-Chair, IEEE ICCA 2025; Publicity Co-Chair, IEEE CDC 2023
+
+groups:
+  - title: Research Fellows
+    members:
+      - name: Lei He
+        role: Research Fellow
+        since: 2024
+        research: Aerial robotics
+      - name: Fenglan Wang
+        role: Research Fellow
+        since: 2024
+        research: Safe multi-agent control and learning
+      - name: Lidong Li
+        role: Research Fellow
+        since: 2025
+        research: Data-driven nonlinear control
+      - name: Wenhan Cao
+        role: Schmidt AI in Science Postdoctoral Fellow
+        since: 2025
+        research: AI for robotics
+
+  - title: PhD Students
+    members:
+      - name: Bingheng Wang
+        since: 2020
+        research: Learning-based estimation and control for aerial robots
+      - name: Zhengtian Ma
+        since: 2021
+      - name: Xuyang Chen
+        since: 2021
+        research: Reinforcement learning theory
+      - name: Zhiyuan Liu
+        since: 2023
+      - name: Yan Rui Tan
+        since: 2023
+      - name: Tianchen Sun
+        since: 2024
+        research: Agile flight and differentiable simulation
+      - name: Rui Huang
+        since: 2024
+        research: Modular aerial robots, embodied AI for aerial manipulation
+        homepage: https://ruihuangnus.github.io
+      - name: Zichen Yan
+        since: 2024
+        research: Vision-based drone navigation with RL
+      - name: Ziyu Wan
+        since: 2024
+        research: Differentiable state estimation
+      - name: Kuankuan Sima
+        since: 2025
+        research: Legged manipulation
+      - name: Nuthasith Gerdpratoom
+        since: 2025
+      - name: Shenao Wang
+        since: 2025
+      - name: Keyu Yan
+        since: 2025
+        research: Offline reinforcement learning
+      - name: Yucong Wang
+        since: 2026
+      - name: Yichao Gao
+        since: 2026
+
+  - title: Master's Students
+    members:
+      - name: Shao Guo
+        role: Master's by Research
+        since: 2024
+      - name: Tianyu Xu
+        role: Master's by Research
+        since: 2024
+      - name: Xin Chen
+        role: MSc
+        since: 2025
+
+alumni:
+  - name: Jingliang Duan
+    role: Research Fellow
+    since: 2021
+  - name: Kai Zhao
+    role: Research Fellow
+    since: 2022
+  - name: Yixiao Wang
+    role: MSc (2022)
+    now: Huawei
+  - name: Shenning Zhang
+    role: MSc (2022)
+  - name: Han Wei Sia
+    role: MSc (2021)
+    now: ST Engineering
+  - name: Hongtuo Nie
+    role: Master's Student
+    since: 2020

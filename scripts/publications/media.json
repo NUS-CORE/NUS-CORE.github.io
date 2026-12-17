@@ -1,0 +1,183 @@
+{
+ "chen2026aero": {
+  "preview": "chen2026aero.jpg"
+ },
+ "yan2026aion": {
+  "preview": "yan2026aion.jpg"
+ },
+ "xie2026camera": {
+  "preview": "xie2026camera.jpg"
+ },
+ "wan2026diffpf": {
+  "preview": "wan2026diffpf.jpg",
+  "code": "https://github.com/ZiyuNUS/DiffPF",
+  "arxiv": "2507.15716"
+ },
+ "chen2026finite": {
+  "preview": "chen2026finite.jpg"
+ },
+ "lyu2026instruction": {
+  "preview": "lyu2026instruction.jpg"
+ },
+ "hou2026langgap": {
+  "preview": "hou2026langgap.jpg",
+  "code": "https://github.com/YC11Hou/langgap",
+  "arxiv": "2603.00592"
+ },
+ "sun2026learning": {
+  "preview": "sun2026learning.jpg",
+  "arxiv": "2508.21592"
+ },
+ "gerdpratoom2026learning": {
+  "preview": "gerdpratoom2026learning.jpg"
+ },
+ "sima2026macronav": {
+  "preview": "sima2026macronav.jpg",
+  "code": "https://github.com/SimonKennethRobo/MacroNav",
+  "arxiv": "2511.04320"
+ },
+ "xin2026octopus": {
+  "preview": "xin2026octopus.jpg"
+ },
+ "yan2026omni": {
+  "preview": "yan2026omni.jpg"
+ },
+ "duan2026optimization": {
+  "preview": "duan2026optimization.jpg"
+ },
+ "cao2026step": {
+  "preview": "cao2026step.jpg"
+ },
+ "sima2026reco": {
+  "preview": "sima2026reco.jpg"
+ },
+ "wang2026resilient": {
+  "preview": "wang2026resilient.jpg"
+ },
+ "wang2026safe": {
+  "code": "https://github.com/hublan24/HJB-GNN",
+  "arxiv": "2506.22117"
+ },
+ "huang2026transformars": {
+  "preview": "huang2026transformars.jpg"
+ },
+ "lu2026tube": {
+  "preview": "lu2026tube.jpg"
+ },
+ "chen2026vipo": {
+  "code": "https://github.com/NUS-CORE/vipo"
+ },
+ "wang2025diffcoord": {
+  "preview": "wang2025diffcoord.jpg",
+  "code": "https://github.com/BinghengNUS/DiffCoord"
+ },
+ "wan2025filter": {
+  "preview": "wan2025filter.jpg",
+  "code": "https://github.com/ZiyuNUS/DnDFilter",
+  "arxiv": "2503.01274"
+ },
+ "meng2025incremental": {
+  "preview": "meng2025incremental.jpg",
+  "arxiv": "2508.21367"
+ },
+ "huang2025complexity": {
+  "preview": "huang2025complexity.jpg"
+ },
+ "chen2025convergence": {
+  "preview": "chen2025convergence.jpg"
+ },
+ "huang2025robust": {
+  "preview": "huang2025robust.jpg"
+ },
+ "lu2025safe": {
+  "preview": "lu2025safe.jpg",
+  "arxiv": "2401.17837"
+ },
+ "chen2025taming": {
+  "preview": "chen2025taming.jpg",
+  "code": "https://github.com/NUS-CORE/adac"
+ },
+ "wang2025target": {
+  "preview": "wang2025target.jpg"
+ },
+ "wang2024auto": {
+  "preview": "wang2024auto.jpg",
+  "code": "https://github.com/RCL-NUS/Auto-Multilift"
+ },
+ "chen2024global": {
+  "preview": "chen2024global.jpg",
+  "arxiv": "2505.01041"
+ },
+ "cheng2024state": {
+  "preview": "cheng2024state.jpg"
+ },
+ "wang2024trust": {
+  "preview": "wang2024trust.jpg",
+  "code": "https://github.com/BinghengNUS/TR-NeuroMHE",
+  "arxiv": "2309.05955"
+ },
+ "chen2023finite": {
+  "preview": "chen2023finite.jpg",
+  "arxiv": "2210.09921"
+ },
+ "chen2023global": {
+  "preview": "chen2023global.jpg",
+  "arxiv": "2208.08744"
+ },
+ "wang2023learning": {
+  "preview": "wang2023learning.jpg",
+  "code": "https://github.com/BinghengNUS/LearningAgileFlight_SE3",
+  "arxiv": "2209.11097"
+ },
+ "wang2023neural": {
+  "preview": "wang2023neural.jpg",
+  "code": "https://github.com/RCL-NUS/NeuroMHE",
+  "arxiv": "2206.10397"
+ },
+ "duan2023optimization": {
+  "preview": "duan2023optimization.jpg",
+  "arxiv": "2201.09598"
+ },
+ "duan2023optimizationb": {
+  "preview": "duan2023optimizationb.jpg",
+  "code": "https://github.com/jieli18/sof",
+  "arxiv": "2310.19022"
+ },
+ "zhao2023unifying": {
+  "preview": "zhao2023unifying.jpg"
+ },
+ "xiong2022deterministic": {
+  "preview": "xiong2022deterministic.jpg"
+ },
+ "duan2022optimizationb": {
+  "preview": "duan2022optimizationb.jpg",
+  "arxiv": "2209.05042"
+ },
+ "duan2022optimization": {
+  "preview": "duan2022optimization.jpg",
+  "arxiv": "2109.13132"
+ },
+ "zhao2022unified": {
+  "preview": "zhao2022unified.jpg"
+ },
+ "wang2021differentiable": {
+  "preview": "wang2021differentiable.jpg",
+  "code": "https://github.com/BinghengNUS/DMHE",
+  "arxiv": "2108.03212"
+ },
+ "gao2021exponential": {
+  "preview": "gao2021exponential.jpg"
+ },
+ "zhao2021faster": {
+  "preview": "zhao2021faster.jpg"
+ },
+ "weng2021momentum": {
+  "preview": "weng2021momentum.jpg"
+ },
+ "zhang2021parallel": {
+  "preview": "zhang2021parallel.jpg"
+ },
+ "xiong2020finite": {
+  "preview": "xiong2020finite.jpg"
+ }
+}

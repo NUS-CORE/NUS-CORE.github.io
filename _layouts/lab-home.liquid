@@ -1,0 +1,147 @@
+---
+layout: default
+---
+{% comment %}
+  CORE Lab homepage. Sections, top to bottom: hero video, mission + research areas,
+  featured research (_data/highlights.yml), news (_news/), selected publications
+  (selected={true} in papers.bib), join-us banner. The page body ({{ content }}) is the
+  mission text.
+{% endcomment %}
+
+<section class="lab-hero">
+  <video
+    class="lab-hero-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="metadata"
+    poster="{{ '/assets/img/lab/hero_poster.jpg' | relative_url }}"
+  >
+    <source src="{{ '/assets/video/lab/hero.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <div class="lab-hero-shade"></div>
+  <div class="lab-hero-text">
+    <p class="lab-hero-kicker">National University of Singapore</p>
+    <h1 class="lab-hero-title">
+      <img class="lab-hero-logo" src="{{ site.logo_dark | relative_url }}" alt="{{ site.title }}">
+    </h1>
+    <p class="lab-hero-sub">{{ site.lab_fullname }}</p>
+    <p class="lab-hero-tagline">{{ page.tagline }}</p>
+    <div class="lab-hero-cta">
+      <a class="lab-btn lab-btn-primary" href="{{ '/research/' | relative_url }}">Our research</a>
+      <a class="lab-btn" href="{{ '/publications/' | relative_url }}">Publications</a>
+      <a class="lab-btn" href="{{ '/join/' | relative_url }}">Join us</a>
+    </div>
+  </div>
+</section>
+
+<div class="post lab-home">
+  <section class="lab-section lab-about">
+    <div class="lab-about-text">{{ content }}</div>
+    {% comment %}
+      Order the research areas by paper count, most first; ties keep the order in about.md.
+      Counts come from _plugins/theme-counts.rb. Sort keys look like "1014|97": count + 1000,
+      then 99 - position, so a plain string sort (reversed) gives the right order.
+    {% endcomment %}
+    {% assign area_keys = '' | split: '' %}
+    {% for area in page.areas %}
+      {% assign n = site.data.theme_counts[area.key] | default: 0 | plus: 1000 %}
+      {% assign tie = 99 | minus: forloop.index0 %}
+      {% capture sort_key %}{{ n }}|{{ tie }}|{{ forloop.index0 }}{% endcapture %}
+      {% assign area_keys = area_keys | push: sort_key %}
+    {% endfor %}
+    {% assign area_keys = area_keys | sort | reverse %}
+    <div class="lab-areas">
+      {% for sort_key in area_keys %}
+        {% assign idx = sort_key | split: '|' | last | plus: 0 %}
+        {% assign area = page.areas[idx] %}
+        {% assign count = site.data.theme_counts[area.key] | default: 0 %}
+        <a class="lab-area" href="{{ area.link | relative_url }}">
+          <i class="{{ area.icon }}"></i>
+          <span class="lab-area-name">{{ area.name }}</span>
+          <span class="lab-area-count" title="{{ count }} papers">{{ count }}</span>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="lab-section">
+    <div class="lab-section-head">
+      <h2>Recent featured research</h2>
+      <a href="{{ '/research/' | relative_url }}">All research &rarr;</a>
+    </div>
+    {% assign featured = site.data.highlights | where_exp: 'item', 'item.video' | sort: 'date' | reverse %}
+    <div class="lab-cards">
+      {% for item in featured limit: 6 %}
+        <a class="lab-card" href="{{ item.link | relative_url }}">
+          <div class="lab-card-media">
+            <video
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="none"
+              poster="{{ item.image | prepend: '/assets/img/' | relative_url }}"
+            >
+              <source src="{{ item.video | prepend: '/assets/video/lab/' | relative_url }}" type="video/mp4">
+            </video>
+            <span class="lab-badge">{{ item.venue }}</span>
+          </div>
+          <div class="lab-card-body">
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.blurb }}</p>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="lab-section lab-two-col">
+    <div class="lab-news">
+      <div class="lab-section-head">
+        <h2>News</h2>
+        <a href="{{ '/news/' | relative_url }}">All news &rarr;</a>
+      </div>
+      <ul class="lab-news-list">
+        {% assign news = site.news | reverse %}
+        {% for item in news limit: page.news_limit %}
+          <li>
+            <span class="lab-news-date">{{ item.date | date: '%b %Y' }}</span>
+            <span class="lab-news-text">{{ item.content | remove: '<p>' | remove: '</p>' | emojify }}</span>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="lab-side">
+    <aside class="lab-join-card">
+      <h3>Join CORE Lab</h3>
+      <p>
+        We are looking for motivated PhD students and postdocs in aerial robotics, control, reinforcement learning and
+        embodied AI. Current openings focus on onboard end-to-end navigation, SLAM, LIO and VIO for UAVs.
+      </p>
+      <a class="lab-btn lab-btn-primary" href="{{ '/join/' | relative_url }}">Openings &amp; how to apply</a>
+    </aside>
+    <aside class="lab-follow-card">
+      <h3>Watch our robots fly</h3>
+      <p>Experiment videos and lab life on our channels.</p>
+      {% include lab_media.liquid style="pills" %}
+    </aside>
+    </div>
+  </section>
+
+  <section class="lab-section">
+    <div class="lab-section-head">
+      <h2>Recent publications</h2>
+      <a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
+    </div>
+    {% comment %} 2026 papers: peer-reviewed first, then preprints. Update the year each January. {% endcomment %}
+    <div class="publications">
+      {% bibliography --group_by none --query @*[year=2026 && abbr!=arXiv && abbr!=Preprint] %}
+    </div>
+    <h3 class="lab-subhead">Preprints</h3>
+    <div class="publications">
+      {% bibliography --group_by none --query @*[year=2026 && abbr=arXiv || year=2026 && abbr=Preprint] %}
+    </div>
+  </section>
+</div>

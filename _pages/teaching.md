@@ -1,12 +1,25 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: Materials for courses you taught. Replace this text with your description.
+title: Teaching
+description: Courses taught by Prof. Lin Zhao at NUS.
 nav: true
-nav_order: 6
+nav_order: 5
 ---
 
-For now, this page is assumed to be a static description of your courses. You can convert it to a collection similar to `_projects/` so that you can have a dedicated page for each course.
+Prof. Zhao received the **College Teaching Excellence Award** (AY2023/2024) at NUS.
 
-Organize your courses by years, topics, or universities, however you like!
+## National University of Singapore
+
+| Course | Title | Materials |
+| :----- | :---- | :-------- |
+| CEG5301 | Machine Learning with Applications | [Supplementary notes](https://drive.google.com/file/d/1t9XIX6rZuIZ-ihHJ82c761NTPlnfDkwz/view?usp=sharing) (proofs with detailed derivations in reinforcement learning) |
+| EE4705 | Human-Robot Interaction | |
+| EE4308 | Autonomous Robot Systems | |
+| EE2012 / EE2012A | Analytical Methods in Electrical and Computer Engineering | |
+{: .table .table-sm}
+
+## The Ohio State University
+
+- Instructor, ECE 3557 Control Systems Laboratory (Spring 2014, Spring 2015)
+- Teaching Assistant, ECE 3020 Introduction to Electronics (Spring and Autumn 2014)

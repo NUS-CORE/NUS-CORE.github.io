@@ -2,7 +2,12 @@
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
-      {% if page.permalink != '/' %}
+      {% if site.logo %}
+        <a class="navbar-brand lab-brand" href="{{ site.baseurl }}/" aria-label="{{ site.title }} home">
+          <img class="lab-logo lab-logo-light" src="{{ site.logo | relative_url }}" alt="{{ site.title }}" height="40">
+          <img class="lab-logo lab-logo-dark" src="{{ site.logo_dark | relative_url }}" alt="{{ site.title }}" height="40">
+        </a>
+      {% elsif page.permalink != '/' %}
         <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
           {% if site.title == 'blank' %}
             {% if site.first_name %}

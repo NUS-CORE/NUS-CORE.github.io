@@ -1,0 +1,659 @@
+/*******************************************************************************
+ * CORE Lab styles: homepage hero, featured cards, people grid, research themes.
+ ******************************************************************************/
+
+$lab-radius: 10px;
+
+.lab-btn {
+  display: inline-block;
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+  border: 1.5px solid currentColor;
+  font-weight: 500;
+  color: inherit;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+
+  &:hover {
+    text-decoration: none;
+    color: var(--global-hover-text-color);
+    background-color: var(--global-accent-color);
+    border-color: var(--global-accent-color);
+  }
+}
+
+.lab-btn-primary {
+  background-color: var(--global-accent-color);
+  border-color: var(--global-accent-color);
+  color: #fff;
+
+  &:hover {
+    filter: brightness(1.08);
+  }
+}
+
+/* ---------- Hero ---------- */
+
+body {
+  overflow-x: clip; // the full-bleed hero is 100vw wide, which includes the scrollbar
+}
+
+.lab-hero {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-top: -3rem; // cancel the container's mt-5 so the video meets the navbar
+  height: min(78vh, 640px);
+  min-height: 420px;
+  overflow: hidden;
+  background: #0b1f3a;
+  color: #fff;
+}
+
+.lab-hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lab-hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 25, 55, 0.82) 0%, rgba(0, 25, 55, 0.45) 55%, rgba(0, 25, 55, 0.1) 100%);
+}
+
+.lab-hero-text {
+  position: relative;
+  max-width: $max-content-width;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  .lab-hero-kicker,
+  .lab-hero-title,
+  .lab-hero-sub,
+  .lab-hero-tagline,
+  a.lab-btn {
+    color: #fff;
+  }
+
+  a.lab-btn-primary:hover {
+    color: #fff;
+  }
+}
+
+.lab-hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.8rem;
+  opacity: 0.85;
+  margin-bottom: 0.4rem;
+}
+
+.lab-hero-title {
+  font-size: clamp(2.8rem, 7vw, 4.6rem);
+  font-weight: 700;
+  line-height: 1;
+  margin: 0;
+}
+
+.lab-hero-sub {
+  font-size: 1.25rem;
+  margin: 0.6rem 0 0;
+  opacity: 0.95;
+}
+
+.lab-hero-tagline {
+  font-size: 1.05rem;
+  max-width: 34rem;
+  margin: 1rem 0 1.6rem;
+  opacity: 0.9;
+}
+
+.lab-hero-cta {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* ---------- Sections ---------- */
+
+.lab-home {
+  margin-top: 2.5rem;
+}
+
+.lab-section {
+  margin: 0 0 3.5rem;
+
+  h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin: 0;
+  }
+}
+
+.lab-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--global-divider-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.25rem;
+
+  a {
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+}
+
+.lab-about-text {
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.lab-areas {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.lab-area {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: $lab-radius;
+  color: var(--global-text-color);
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition:
+    border-color 0.15s ease,
+    transform 0.15s ease;
+
+  i {
+    color: var(--global-theme-color);
+    font-size: 1.1rem;
+    width: 1.3rem;
+    text-align: center;
+  }
+
+  &:hover {
+    text-decoration: none;
+    border-color: var(--global-theme-color);
+    transform: translateY(-2px);
+  }
+}
+
+/* ---------- Featured research cards ---------- */
+
+.lab-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+
+.lab-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: $lab-radius;
+  overflow: hidden;
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  color: var(--global-text-color);
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+
+  &:hover {
+    text-decoration: none;
+    color: var(--global-text-color);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  }
+}
+
+.lab-card-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #0b1f3a;
+
+  video,
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+.lab-badge {
+  position: absolute;
+  left: 0.6rem;
+  top: 0.6rem;
+  background: var(--global-accent-color);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+}
+
+.lab-card-body {
+  padding: 0.9rem 1rem 1.1rem;
+
+  h3 {
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0 0 0.4rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+    margin: 0;
+    line-height: 1.5;
+  }
+}
+
+/* ---------- News + join ---------- */
+
+.lab-two-col {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.lab-news-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    display: grid;
+    grid-template-columns: 5.5rem 1fr;
+    gap: 0.75rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed var(--global-divider-color);
+    font-size: 0.95rem;
+  }
+}
+
+.lab-news-date {
+  color: var(--global-theme-color);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding-top: 0.1rem;
+}
+
+.lab-join-card {
+  border-radius: $lab-radius;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #003d7c 0%, #0b5aa8 100%);
+  color: #fff;
+
+  // The theme colours every h3/p/span directly, so white must be set on them, not inherited.
+  h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-top: 0;
+    color: #fff;
+  }
+
+  p {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .lab-btn {
+    color: #fff;
+  }
+}
+
+/* ---------- People ---------- */
+
+.lab-pi {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: 3rem;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+
+  h2 {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.lab-pi-title {
+  color: var(--global-text-color-light);
+  margin-bottom: 0.75rem;
+}
+
+.lab-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  font-size: 0.95rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.lab-avatar {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: $lab-radius;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #003d7c, #2f6db5);
+  color: #fff;
+  font-weight: 600;
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+  user-select: none;
+}
+
+.lab-people-group {
+  margin-bottom: 2.5rem;
+
+  h2 {
+    font-size: 1.35rem;
+    font-weight: 600;
+    border-bottom: 1px solid var(--global-divider-color);
+    padding-bottom: 0.4rem;
+    margin-bottom: 1.25rem;
+  }
+}
+
+.lab-people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1.5rem 1.25rem;
+}
+
+.lab-person {
+  text-align: center;
+
+  .lab-avatar {
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .lab-person-name {
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .lab-person-meta {
+    font-size: 0.82rem;
+    color: var(--global-text-color-light);
+    margin: 0.1rem 0 0;
+    line-height: 1.4;
+  }
+
+  .lab-person-links {
+    margin-top: 0.3rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    font-size: 0.95rem;
+  }
+}
+
+.lab-alumni {
+  list-style: none;
+  padding: 0;
+  columns: 2;
+
+  @media (max-width: 640px) {
+    columns: 1;
+  }
+
+  li {
+    break-inside: avoid;
+    padding: 0.25rem 0;
+  }
+
+  .lab-person-meta {
+    color: var(--global-text-color-light);
+    font-size: 0.9rem;
+  }
+}
+
+/* ---------- Research themes ---------- */
+
+.lab-themes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.lab-theme-hero {
+  border-radius: $lab-radius;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  aspect-ratio: 21 / 9;
+  background: #0b1f3a;
+
+  video,
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+/* ---------- Join page ---------- */
+
+.lab-openings {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+
+.lab-opening {
+  border: 1px solid var(--global-divider-color);
+  border-left: 4px solid var(--global-accent-color);
+  border-radius: $lab-radius;
+  padding: 1rem 1.2rem;
+
+  h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 0;
+  }
+
+  ul {
+    padding-left: 1.1rem;
+    margin-bottom: 0;
+    font-size: 0.95rem;
+  }
+}
+
+/* ---------- Publications by category ---------- */
+
+.lab-pub-nav {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin: 1rem 0 0.5rem;
+
+  .lab-btn {
+    color: var(--global-theme-color);
+  }
+}
+
+.lab-pub-section {
+  margin-top: 2.5rem;
+  scroll-margin-top: 4.5rem; // keep the heading clear of the fixed navbar
+}
+
+.lab-pub-heading {
+  font-size: 1.9rem;
+  font-weight: 600;
+  border-bottom: 2px solid var(--global-theme-color);
+  padding-bottom: 0.35rem;
+  margin-bottom: 0.4rem;
+}
+
+.lab-pub-desc {
+  color: var(--global-text-color-light);
+  margin-bottom: 0.5rem;
+}
+
+.lab-subhead {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--global-text-color-light);
+  margin: 1.75rem 0 0.25rem;
+}
+
+.lab-area-name {
+  flex: 1;
+  line-height: 1.25;
+}
+
+.lab-area-count {
+  flex-shrink: 0;
+  min-width: 1.9rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--global-theme-color);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+// Lab logo: navbar (swaps with the theme) and hero
+.lab-brand {
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+.lab-logo {
+  height: 40px;
+  width: auto;
+}
+.lab-logo-dark {
+  display: none;
+}
+html[data-theme="dark"] {
+  .lab-logo-light {
+    display: none;
+  }
+  .lab-logo-dark {
+    display: inline;
+  }
+}
+.lab-hero-logo {
+  display: block;
+  height: clamp(4.5rem, 11vw, 7.5rem);
+  width: auto;
+  margin: 0.25rem 0 0.75rem;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.35));
+}
+
+// Lab channels (YouTube / Bilibili / Xiaohongshu)
+.lab-side {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.lab-follow-card {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 12px;
+  padding: 1.25rem 1.4rem;
+  h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+  }
+  p {
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.8rem;
+  }
+}
+.lab-media {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-bottom: 0.4rem;
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color-light);
+    font-size: 1.35rem;
+    text-decoration: none;
+    transition: color 0.15s, transform 0.15s;
+    &:hover {
+      color: var(--media-color);
+      transform: translateY(-1px);
+    }
+  }
+}
+.lab-media-badge {
+  display: inline-block;
+  padding: 0.1rem 0.3rem;
+  border-radius: 5px;
+  background: var(--media-color);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+.lab-media-pills {
+  justify-content: flex-start;
+  gap: 0.5rem;
+  a {
+    font-size: 0.9rem;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 999px;
+    color: var(--global-text-color);
+    i {
+      color: var(--media-color);
+      font-size: 1.05rem;
+    }
+    &:hover {
+      color: var(--global-text-color);
+      border-color: var(--media-color);
+    }
+  }
+  .lab-media-name {
+    font-weight: 500;
+  }
+}
