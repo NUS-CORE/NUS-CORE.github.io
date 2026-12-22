@@ -193,6 +193,9 @@ exclude:
   - readme_preview/
   - scripts/
   - vendor
+  # IROS workshop paper and poster taken off the site; the files stay in the repo
+  - assets/standalone/MARS2/static/pdfs/MARS_IROS_Workshop.pdf
+  - assets/standalone/MARS2/static/pdfs/MARS_IROS2025_workshop_poster.pdf
 keep_files:
   - CNAME
   - .nojekyll
